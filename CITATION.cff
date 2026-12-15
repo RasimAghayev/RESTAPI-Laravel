@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "RESTAPI-Laravel"
+abstract: "Laravel REST API for customer invoices: Customer/Invoice/InvoiceItems models with API resources (V1), Postman collections, API resource collections"
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/RESTAPI-Laravel"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
